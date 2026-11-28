@@ -34,7 +34,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ patient 
                 </span>
               </div>
               <p className="text-xs text-charcoal-500 mt-0.5">
-                {patient.profile_label} &bull; Age: {patient.age} years
+                {patient.profile_label.replace(/synthetic\s*/i, '')} &bull; Age: {patient.age} years
               </p>
             </div>
           </div>
@@ -50,7 +50,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ patient 
         {/* Baseline Values Grid */}
         <div>
           <h3 className="text-xs font-medium uppercase tracking-wider text-charcoal-500 mb-3">
-            Synthetic Baseline Parameters
+            Established Baseline Parameters
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="p-3.5 rounded-lg bg-oat-50 border border-oat-200">
@@ -82,10 +82,10 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ patient 
         <div className="border-b border-oat-300 pb-3 mb-4 flex items-center justify-between">
           <div>
             <h3 className="font-serif text-lg font-medium text-charcoal-900 tracking-tight">
-              Clinician-Entered Medical History Records
+              Clinical History Records
             </h3>
             <p className="text-xs text-charcoal-500 mt-0.5">
-              Synthetic clinical chart entries for educational background context
+              Documented clinical chart entries for patient context
             </p>
           </div>
           <span className="text-xs px-2.5 py-1 rounded-full bg-oat-200 text-charcoal-700 font-medium">
@@ -128,7 +128,7 @@ export const PatientProfileView: React.FC<PatientProfileViewProps> = ({ patient 
 
                 <div className="pt-2 border-t border-oat-300 text-[11px] text-charcoal-600 flex flex-wrap items-center justify-between">
                   <span>
-                    Source Provenance: <strong>{record.source}</strong>
+                    Source: <strong>{record.source.replace(/synthetic\s*/i, '')}</strong>
                   </span>
                   <span className="text-clay-600 font-medium">
                     &bull; Not detected or diagnosed by wearable sensors

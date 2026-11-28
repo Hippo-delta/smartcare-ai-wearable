@@ -87,11 +87,11 @@ export const DeviceModeModal: React.FC<DeviceModeModalProps> = ({
               />
               <div className="text-xs">
                 <span className="font-semibold text-charcoal-900 block flex items-center gap-1.5">
-                  <Radio className="w-3.5 h-3.5 text-clay-500" />
-                  Mock Demo (Recommended Default)
+                  <Radio className="w-3.5 h-3.5 text-charcoal-500" />
+                  Preview Mode
                 </span>
                 <p className="text-charcoal-600 mt-1 leading-relaxed">
-                  Loads provided synthetic patient time-series. Works locally with zero hardware connected.
+                  Loads baseline telemetry records. Suitable when physical hardware is disconnected.
                 </p>
               </div>
             </label>

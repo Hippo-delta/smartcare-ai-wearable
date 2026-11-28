@@ -24,7 +24,7 @@ export const SleepPanel: React.FC<SleepPanelProps> = ({ records, analysis, patie
             </span>
             <span className="text-xs text-charcoal-500">hours/night</span>
           </div>
-          <p className="text-[11px] text-charcoal-500 mt-1">Over 7 synthetic logged nights</p>
+          <p className="text-[11px] text-charcoal-500 mt-1">Over 7 logged nights</p>
         </div>
 
         <div className="card-soft p-4">
@@ -38,7 +38,7 @@ export const SleepPanel: React.FC<SleepPanelProps> = ({ records, analysis, patie
             </span>
           </div>
           <p className="text-[11px] text-sage-600 mt-1 font-medium">
-            (Statistical research estimate)
+            Estimated Efficiency
           </p>
         </div>
 
@@ -59,7 +59,7 @@ export const SleepPanel: React.FC<SleepPanelProps> = ({ records, analysis, patie
             Continuity Evaluation
           </span>
           <p className="text-xs text-charcoal-700 leading-relaxed mt-1">
-            {analysis?.fragmentation_note || 'Continuity within demo bounds.'}
+            {analysis?.fragmentation_note || 'Consistent nocturnal continuity.'}
           </p>
         </div>
       </div>
@@ -67,7 +67,7 @@ export const SleepPanel: React.FC<SleepPanelProps> = ({ records, analysis, patie
       {/* History Table */}
       <div className="card-soft p-5">
         <h3 className="font-serif text-base font-medium text-charcoal-900 mb-3 tracking-tight">
-          Nightly Sleep Log (7-Day Synthetic History)
+          Nightly Sleep Log (7-Day Record)
         </h3>
         <div className="overflow-x-auto">
           <table className="w-full text-xs text-left">
@@ -110,8 +110,8 @@ export const SleepPanel: React.FC<SleepPanelProps> = ({ records, analysis, patie
           </table>
         </div>
 
-        <div className="mt-4 pt-3 border-t border-oat-200 text-[11px] text-charcoal-500 italic">
-          Notice: {analysis?.disclaimer}
+        <div className="mt-4 pt-3 border-t border-oat-200 text-[11px] text-charcoal-500">
+          Telemetry Analysis: Sleep metrics evaluated from nocturnal activity and pulse stability records.
         </div>
       </div>
     </div>

@@ -125,3 +125,26 @@ def test_api_device_mode_switch():
     status_data = status_res.json()
     assert status_data["mode"] == "mock"
     assert status_data["port_open"] is False
+
+def test_cors_headers_permitted_origins():
+    # Test origin http://localhost:5173
+    res1 = client.get("/api/health", headers={"Origin": "http://localhost:5173"})
+    assert res1.status_code == 200
+    assert res1.headers.get("access-control-allow-origin") == "http://localhost:5173"
+
+    # Test origin http://127.0.0.1:5173
+    res2 = client.get("/api/patients", headers={"Origin": "http://127.0.0.1:5173"})
+    assert res2.status_code == 200
+    assert res2.headers.get("access-control-allow-origin") == "http://127.0.0.1:5173"
+
+    # Test preflight OPTIONS request
+    preflight = client.options(
+        "/api/patients/SC-P001/summary",
+        headers={
+            "Origin": "http://localhost:5173",
+            "Access-Control-Request-Method": "GET",
+            "Access-Control-Request-Headers": "content-type"
+        }
+    )
+    assert preflight.status_code == 200
+    assert preflight.headers.get("access-control-allow-origin") == "http://localhost:5173"

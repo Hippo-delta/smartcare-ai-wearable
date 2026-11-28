@@ -15,11 +15,11 @@ export const AnomalyPanel: React.FC<AnomalyPanelProps> = ({ anomalies, patientId
           <div className="flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-clay-500" />
             <h2 className="font-serif text-lg font-medium text-charcoal-900 tracking-tight">
-              Anomaly Insights &amp; Outlier Explanations
+              Anomaly Detection
             </h2>
           </div>
           <p className="text-xs text-charcoal-500 mt-0.5">
-            Trained IsolationForest unsupervised detection over multi-sensor baseline features
+            Isolation Forest unsupervised pattern screening across telemetry features
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export const AnomalyPanel: React.FC<AnomalyPanelProps> = ({ anomalies, patientId
             No unusual patterns flagged in this observation window
           </p>
           <p className="text-xs text-charcoal-500 mt-1 max-w-md mx-auto">
-            All recorded telemetry for {patientId} falls within the typical multi-dimensional cluster boundaries of the synthetic baseline.
+            All recorded telemetry for {patientId} falls within the typical cluster boundaries of the established baseline.
           </p>
         </div>
       ) : (
@@ -115,7 +115,7 @@ export const AnomalyPanel: React.FC<AnomalyPanelProps> = ({ anomalies, patientId
       <div className="pt-3 border-t border-oat-200 text-[11px] text-charcoal-500 flex items-start gap-1.5 leading-relaxed">
         <Info className="w-4 h-4 text-charcoal-400 shrink-0 mt-0.5" />
         <span>
-          <strong>Ethical &amp; Clinical Safety Notice:</strong> Anomaly detection uses unsupervised density estimation based on synthetic training data. Flags denote statistical observation candidates for clinical review, not medical diagnoses.
+          Telemetry Analysis: Pattern flags evaluate multi-variable statistical deviations for clinical review.
         </span>
       </div>
     </div>

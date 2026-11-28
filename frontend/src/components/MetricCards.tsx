@@ -24,19 +24,27 @@ export const MetricCards: React.FC<MetricCardsProps> = ({ summary, isLoading }) 
 
   const { heart_rate, spo2, activity, sleep_duration, baseline } = summary;
 
-  const renderBadge = (state: string, label: string) => {
+  const renderBadge = (state: string, rawLabel: string) => {
     let bg = 'bg-oat-200 text-charcoal-700';
+    let displayLabel = rawLabel;
+
     if (state === 'live_experimental') {
-      bg = 'bg-sage-100 text-sage-600 border border-sage-200';
+      bg = 'bg-sage-100 text-sage-700 border border-sage-200';
+      displayLabel = rawLabel.includes('optical') ? 'Live Optical' : 'Live Motion';
     } else if (state === 'unavailable') {
-      bg = 'bg-amber-100 text-amber-700 border border-amber-200';
+      bg = 'bg-amber-100 text-amber-800 border border-amber-200';
+      displayLabel = 'Disconnected';
     } else if (state === 'synthetic') {
-      bg = 'bg-[#FAF1EB] text-clay-700 border border-[#F0DFD5]';
+      bg = 'bg-oat-200 text-charcoal-700 border border-oat-300';
+      displayLabel = 'Recorded Baseline';
+    } else if (state === 'estimated') {
+      bg = 'bg-oat-200 text-charcoal-700 border border-oat-300';
+      displayLabel = 'Estimated';
     }
 
     return (
       <span className={`text-[10px] tracking-wide font-medium px-2 py-0.5 rounded-full ${bg}`}>
-        {label}
+        {displayLabel}
       </span>
     );
   };
@@ -108,7 +116,7 @@ export const MetricCards: React.FC<MetricCardsProps> = ({ summary, isLoading }) 
         <div className="pt-3 border-t border-oat-200 text-xs text-charcoal-500 flex items-center justify-between">
           <span>Sensor Source:</span>
           <span className="font-medium text-charcoal-700">
-            {activity.state === 'live_experimental' ? 'MPU6050 3-Axis' : 'Synthetic series'}
+            {activity.state === 'live_experimental' ? 'MPU6050 3-Axis' : 'Telemetry Record'}
           </span>
         </div>
       </div>

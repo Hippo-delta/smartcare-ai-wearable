@@ -69,11 +69,11 @@ export const VitalsTrendChart: React.FC<VitalsTrendChartProps> = ({
           <div className="flex items-center gap-2">
             <Heart className="w-4 h-4 text-clay-500" />
             <h2 className="font-serif text-lg font-medium text-charcoal-900 tracking-tight">
-              Heart Rate Telemetry Trend
+              Vitals Monitoring
             </h2>
           </div>
           <p className="text-xs text-charcoal-500 mt-0.5">
-            Wearable photoplethysmography sensor readings (BPM) relative to resting baseline
+            Continuous optical pulse telemetry (BPM) relative to baseline
           </p>
         </div>
 
@@ -146,7 +146,7 @@ export const VitalsTrendChart: React.FC<VitalsTrendChartProps> = ({
                         </p>
                         {data.isAnomaly && (
                           <span className="inline-block mt-1 px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-semibold">
-                            Flagged Anomaly Candidate
+                            Outlier Flagged
                           </span>
                         )}
                       </div>
@@ -207,8 +207,8 @@ export const VitalsTrendChart: React.FC<VitalsTrendChartProps> = ({
             <span className="w-2 h-2 rounded-full bg-amber-600 inline-block" /> Flagged Outlier
           </span>
         </div>
-        <span className="italic">
-          Synthetic sensor data stream &bull; Optical sample rate: 30-min aggregate
+        <span className="text-charcoal-500">
+          Sample Resolution: 30-min aggregate
         </span>
       </div>
     </div>

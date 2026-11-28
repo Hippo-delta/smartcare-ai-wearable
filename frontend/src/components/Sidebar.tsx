@@ -29,17 +29,17 @@ export const Sidebar: React.FC<SidebarProps> = ({
   anomalyCount
 }) => {
   const navItems: NavItem[] = [
-    { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'trends', label: 'Vitals Trends', icon: LineChart },
-    { id: 'sleep', label: 'Sleep Continuity', icon: Moon },
+    { id: 'overview', label: 'Patient Overview', icon: LayoutDashboard },
+    { id: 'trends', label: 'Vitals Monitoring', icon: LineChart },
+    { id: 'sleep', label: 'Sleep Analysis', icon: Moon },
     {
       id: 'anomalies',
-      label: 'Anomaly Insights',
+      label: 'Anomaly Detection',
       icon: AlertTriangle,
       badge: anomalyCount > 0 ? anomalyCount : null
     },
     { id: 'profile', label: 'Patient Profile', icon: UserCheck },
-    { id: 'device', label: 'Hardware & Serial', icon: Cpu },
+    { id: 'device', label: 'Device & Hardware', icon: Cpu },
   ];
 
   return (
@@ -85,8 +85,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       <div className="hidden md:block pt-4 border-t border-oat-200 text-[11px] text-charcoal-500 px-3 space-y-1">
-        <p className="font-serif italic text-charcoal-700">Yonobi Calm Palette</p>
-        <p>Tactile, warm &amp; accessible health monitoring.</p>
+        <p className="font-medium text-charcoal-700">SmartCare System</p>
+        <p>Continuous telemetry &amp; intelligent anomaly screening.</p>
       </div>
     </aside>
   );

@@ -13,25 +13,25 @@ export const RecentEventsTimeline: React.FC<RecentEventsTimelineProps> = ({ even
       case 'medical_history':
         return {
           bg: 'bg-charcoal-800 text-white',
-          label: 'Historical Clinical Record',
+          label: 'Clinical History',
           icon: ShieldAlert
         };
       case 'wearable_observation':
         return {
           bg: 'bg-clay-500 text-white',
-          label: 'Wearable Observation',
+          label: 'Telemetry Observation',
           icon: Heart
         };
       case 'sleep_pattern':
         return {
           bg: 'bg-sage-600 text-white',
-          label: 'Sleep Pattern Summary',
+          label: 'Sleep Metric',
           icon: Moon
         };
       case 'ml_anomaly':
         return {
           bg: 'bg-amber-600 text-white',
-          label: 'ML Anomaly Flag',
+          label: 'Anomaly Flag',
           icon: AlertTriangle
         };
       default:
@@ -47,10 +47,10 @@ export const RecentEventsTimeline: React.FC<RecentEventsTimelineProps> = ({ even
     <div className="card-soft p-6">
       <div className="border-b border-oat-300 pb-3 mb-4">
         <h2 className="font-serif text-lg font-medium text-charcoal-900 tracking-tight">
-          Recent Events &amp; Clinical History Timeline
+          Clinical &amp; Telemetry Timeline
         </h2>
         <p className="text-xs text-charcoal-500 mt-0.5">
-          Chronological record separating past clinician-entered history from wearable sensor observations
+          Chronological record of clinical history, nocturnal metrics, and telemetry observations
         </p>
       </div>
 
@@ -107,7 +107,7 @@ export const RecentEventsTimeline: React.FC<RecentEventsTimelineProps> = ({ even
 
                   <div className="pt-2 border-t border-oat-200/80 flex flex-wrap items-center justify-between text-[11px] text-charcoal-500">
                     <span>
-                      Data Provenance: <strong className="text-charcoal-700">{e.source}</strong>
+                      Source: <strong className="text-charcoal-700">{e.source.replace('synthetic ', '')}</strong>
                     </span>
                     <span className="font-mono text-[10px]">ID: {e.event_id}</span>
                   </div>

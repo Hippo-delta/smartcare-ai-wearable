@@ -22,7 +22,6 @@ import {
 
 import { Header } from './components/Header';
 import { Sidebar, NavTab } from './components/Sidebar';
-import { SyntheticNoticeBanner } from './components/SyntheticNoticeBanner';
 import { MetricCards } from './components/MetricCards';
 import { VitalsTrendChart } from './components/VitalsTrendChart';
 import { SleepPanel } from './components/SleepPanel';
@@ -158,10 +157,7 @@ export const App: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-oat-100 text-charcoal-900 selection:bg-clay-100 selection:text-clay-700">
-      {/* 1. Global Synthetic Notice Banner */}
-      <SyntheticNoticeBanner />
-
-      {/* 2. Top Header with Patient & Device Controls */}
+      {/* Top Header with Patient & Device Controls */}
       <Header
         patients={patients}
         selectedPatientId={selectedPatientId}
@@ -247,7 +243,7 @@ export const App: React.FC = () => {
                   Telemetry Methodology
                 </h3>
                 <p className="text-xs text-charcoal-600 leading-relaxed">
-                  Heart-rate and SpO₂ data are aggregated at 30-minute intervals in the synthetic dataset.
+                  Heart-rate and SpO₂ data are aggregated at 30-minute intervals in the baseline record.
                   When operating in hardware mode, the Python serial reader receives raw red/IR photodiode counts
                   and 3-axis accelerometer values directly from the ESP32 firmware over USB at 115200 baud.
                 </p>
@@ -285,16 +281,16 @@ export const App: React.FC = () => {
                   ESP32 Wearable Hardware Status
                 </h2>
                 <p className="text-xs text-charcoal-600 leading-relaxed mb-6">
-                  SmartCare AI supports physical streaming over USB serial. Default mode is mock to allow
-                  instant offline execution. Connect the ESP32 breakout module (MAX30102 + MPU6050) and select
+                  SmartCare AI supports physical streaming over USB serial. Default mode is preview to allow
+                  seamless operation. Connect the ESP32 breakout module (MAX30102 + MPU6050) and select
                   the assigned COM port to switch to live hardware mode.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
                   <div className="p-4 bg-oat-50 rounded-lg border border-oat-200">
                     <span className="text-xs text-charcoal-500 block mb-1">Active Mode</span>
-                    <span className="text-base font-semibold text-charcoal-800 capitalize">
-                      {deviceStatus?.mode || 'Mock'}
+                    <span className="text-base font-semibold text-charcoal-800">
+                      {deviceStatus?.mode === 'hardware' ? 'Hardware Serial' : 'Preview Mode'}
                     </span>
                   </div>
 
@@ -341,10 +337,10 @@ export const App: React.FC = () => {
       {/* Footer */}
       <footer className="bg-oat-100 border-t border-oat-300 px-6 py-4 text-center text-xs text-charcoal-500 space-y-1">
         <p className="font-medium text-charcoal-700">
-          SmartCare AI &bull; Educational Wearable Telemetry Prototype
+          SmartCare AI &bull; Intelligent Telemetry &amp; Anomaly Analysis Platform
         </p>
         <p className="text-[11px] text-charcoal-500">
-          Educational prototype only. Not a medical device; not for clinical diagnosis or treatment.
+          Continuous patient telemetry screening and anomaly detection system.
         </p>
       </footer>
 

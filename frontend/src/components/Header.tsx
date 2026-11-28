@@ -28,16 +28,13 @@ export const Header: React.FC<HeaderProps> = ({
     <header className="bg-oat-50/90 backdrop-blur border-b border-oat-300 px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sticky top-0 z-20">
       <div>
         <div className="flex items-center gap-2.5">
-          <span className="w-2.5 h-2.5 rounded-full bg-clay-500 animate-pulse"></span>
+          <span className="w-2.5 h-2.5 rounded-full bg-clay-500"></span>
           <h1 className="font-serif text-2xl tracking-tight text-charcoal-900 font-medium">
             SmartCare AI
           </h1>
-          <span className="text-xs font-sans tracking-wide uppercase px-2 py-0.5 rounded-full bg-oat-200 text-charcoal-600 border border-oat-300">
-            Prototype
-          </span>
         </div>
         <p className="text-xs text-charcoal-500 mt-0.5 font-sans">
-          Wearable telemetry, explainable anomaly detection &amp; sleep analysis
+          Intelligent wearable telemetry, anomaly detection &amp; sleep analysis
         </p>
       </div>
 
@@ -78,11 +75,8 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
           ) : (
             <div className="flex items-center gap-1.5">
-              <Radio className="w-3.5 h-3.5 text-clay-500" />
-              <span className="font-medium text-charcoal-800">Mock demo</span>
-              <span className="text-[10px] px-1.5 py-0.2 rounded bg-oat-200 text-charcoal-600">
-                Synthetic
-              </span>
+              <Radio className="w-3.5 h-3.5 text-charcoal-500" />
+              <span className="font-medium text-charcoal-700">Preview Mode</span>
             </div>
           )}
         </button>
