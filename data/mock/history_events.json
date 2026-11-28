@@ -1,0 +1,65 @@
+{
+  "notice": "All events are fictional synthetic examples. Historical clinical-history items are not wearable diagnoses.",
+  "events": [
+    {
+      "event_id": "EV-001",
+      "patient_id": "SC-P001",
+      "timestamp": "2024-08-11T14:20:00+05:30",
+      "category": "medical_history",
+      "title": "Prior heart attack (historical record)",
+      "details": "Synthetic clinician-entered history item. Not detected by the wearable or ML.",
+      "source": "synthetic clinician-entered history",
+      "severity": "history"
+    },
+    {
+      "event_id": "EV-002",
+      "patient_id": "SC-P001",
+      "timestamp": "2026-11-24T03:18:00+05:30",
+      "category": "wearable_observation",
+      "title": "Low heart-rate observation",
+      "details": "Synthetic example: 43 BPM for approximately 4 minutes during a sleep window. This is an observation, not a diagnosis.",
+      "source": "synthetic wearable observation",
+      "severity": "review"
+    },
+    {
+      "event_id": "EV-003",
+      "patient_id": "SC-P001",
+      "timestamp": "2026-11-25T02:40:00+05:30",
+      "category": "sleep_pattern",
+      "title": "Fragmented sleep pattern",
+      "details": "Synthetic example: multiple awakenings and shorter-than-usual sleep duration.",
+      "source": "synthetic sleep summary",
+      "severity": "info"
+    },
+    {
+      "event_id": "EV-004",
+      "patient_id": "SC-P002",
+      "timestamp": "2026-11-21T02:52:00+05:30",
+      "category": "wearable_observation",
+      "title": "Low heart-rate observation",
+      "details": "Synthetic example: 49 BPM for approximately 3 minutes during sleep. Not automatically a clinical bradycardia diagnosis.",
+      "source": "synthetic wearable observation",
+      "severity": "review"
+    },
+    {
+      "event_id": "EV-005",
+      "patient_id": "SC-P002",
+      "timestamp": "2026-11-22T18:16:00+05:30",
+      "category": "wearable_observation",
+      "title": "Short elevated-pulse observation",
+      "details": "Synthetic example: 116 BPM for approximately 5 minutes during daytime activity.",
+      "source": "synthetic wearable observation",
+      "severity": "info"
+    },
+    {
+      "event_id": "EV-006",
+      "patient_id": "SC-P002",
+      "timestamp": "2026-11-26T00:35:00+05:30",
+      "category": "sleep_pattern",
+      "title": "Irregular sleep timing",
+      "details": "Synthetic example: bedtime varied substantially over the previous seven nights.",
+      "source": "synthetic sleep summary",
+      "severity": "info"
+    }
+  ]
+}

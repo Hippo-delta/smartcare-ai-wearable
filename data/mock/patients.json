@@ -1,0 +1,41 @@
+{
+  "notice": "SYNTHETIC DEMO DATA \u2014 NOT REAL PATIENTS",
+  "patients": [
+    {
+      "patient_id": "SC-P001",
+      "display_name": "Patient A",
+      "age": 62,
+      "profile_label": "Synthetic demonstration profile",
+      "device_id": "SMARTCARE-ESP32-01",
+      "medical_history": [
+        {
+          "record_id": "MH-001",
+          "event_type": "myocardial_infarction",
+          "display_title": "Prior heart attack (historical record)",
+          "event_date": "2024-08-11T14:20:00+05:30",
+          "source": "synthetic clinician-entered history",
+          "status": "historical_record",
+          "note": "Fictional historical event included only to demonstrate how a patient-entered or clinician-entered medical-history item is displayed. It was not detected by the wristband or an ML model."
+        }
+      ],
+      "baseline": {
+        "resting_hr_bpm": 64,
+        "usual_spo2_percent": 97,
+        "usual_sleep_hours": 6.4
+      }
+    },
+    {
+      "patient_id": "SC-P002",
+      "display_name": "Patient B",
+      "age": 38,
+      "profile_label": "Synthetic demonstration profile",
+      "device_id": "SMARTCARE-ESP32-02",
+      "medical_history": [],
+      "baseline": {
+        "resting_hr_bpm": 72,
+        "usual_spo2_percent": 98,
+        "usual_sleep_hours": 7.2
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+date,patient_id,sleep_duration_hours,bedtime_local,wake_count,sleep_efficiency_percent,pattern_label,source
+2026-11-21,SC-P001,6.1,23:18,2,82,within_demo_baseline,synthetic
+2026-11-22,SC-P001,5.4,00:02,3,76,within_demo_baseline,synthetic
+2026-11-23,SC-P001,6.0,23:42,2,80,within_demo_baseline,synthetic
+2026-11-24,SC-P001,4.9,00:35,5,68,fragmented,synthetic
+2026-11-25,SC-P001,5.2,00:21,4,71,fragmented,synthetic
+2026-11-26,SC-P001,6.3,23:25,2,84,within_demo_baseline,synthetic
+2026-11-27,SC-P001,5.7,00:10,3,75,within_demo_baseline,synthetic
+2026-11-21,SC-P002,7.4,22:50,1,90,within_demo_baseline,synthetic
+2026-11-22,SC-P002,6.0,23:45,2,83,within_demo_baseline,synthetic
+2026-11-23,SC-P002,5.1,00:58,4,72,fragmented,synthetic
+2026-11-24,SC-P002,7.0,22:40,1,88,within_demo_baseline,synthetic
+2026-11-25,SC-P002,4.8,01:20,5,66,fragmented,synthetic
+2026-11-26,SC-P002,6.2,23:30,2,81,within_demo_baseline,synthetic
+2026-11-27,SC-P002,5.5,00:42,3,75,within_demo_baseline,synthetic
